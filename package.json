@@ -1,0 +1,24 @@
+{
+  "name": "task2-nunjucks-gulp",
+  "version": "1.0.0",
+  "description": "Project setup using Gulp and Nunjucks to build the website from Task 1.",
+  "main": "gulpfile.js",
+  "scripts": {
+    "start": "gulp",
+    "build": "gulp build"
+  },
+  "keywords": [
+    "gulp",
+    "nunjucks",
+    "bootstrap"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "browser-sync": "^3.0.2",
+    "del": "^6.0.0",
+    "gulp": "^4.0.2",
+    "gulp-data": "^1.3.1",
+    "gulp-nunjucks-render": "^2.2.3"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Innovate Solutions",
+  "navLinks": [
+    { "url": "index.html", "text": "Home" },
+    { "url": "about.html", "text": "About" },
+    { "url": "contact.html", "text": "Contact" }
+  ],
+  "copyrightYear": 2025
+}

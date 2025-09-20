@@ -1,0 +1,52 @@
+{% extends "layouts/base.njk" %}
+
+{% set title = "Home" %}
+{% set page = { "url": "index.html" } %}
+
+{% block content %}
+<header class="hero-section text-white text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Driving Innovation, Building Futures</h1>
+        <p class="lead my-4">We combine cutting-edge technology with creative thinking to solve complex problems and deliver outstanding results.</p>
+        <a href="contact.html" class="btn btn-primary btn-lg">Get in Touch</a>
+    </div>
+</header>
+
+<section class="features-section py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Our Core Services</h2>
+            <p class="text-muted">Solutions designed to elevate your business.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow-sm feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon bg-primary text-white mb-3"><i class="bi bi-code-slash"></i></div>
+                        <h5 class="card-title">Web Development</h5>
+                        <p class="card-text">Crafting beautiful, responsive, and high-performing websites tailored to your brand's needs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow-sm feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon bg-primary text-white mb-3"><i class="bi bi-cloud-arrow-up"></i></div>
+                        <h5 class="card-title">Cloud Solutions</h5>
+                        <p class="card-text">Leveraging the power of the cloud to deliver scalable, secure, and efficient infrastructure.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow-sm feature-card">
+                    <div class="card-body">
+                        <div class="feature-icon bg-primary text-white mb-3"><i class="bi bi-bar-chart-line"></i></div>
+                        <h5 class="card-title">Digital Strategy</h5>
+                        <p class="card-text">Providing data-driven insights and strategies to help you navigate the digital landscape.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
